@@ -77,3 +77,15 @@ https://stream.ntktv.ua/s/ntk/ntk.m3u8
 https://stream.rai.ua/rai/stream.m3u8
 #EXTINF:-1 tvg-id="Аверс.[UA-UA].ua" tvg-chno="39" tvg-logo="https://i.imgur.com/rHHz94D.png" group-title="Регіони",Аверс (Луцьк)
 https://avers.pp.ua/hls/efir.m3u8
+#EXTINF:-1 tvg-id="Настоящее.время.HD.[EU].ua" tvg-chno="40" tvg-logo="https://i.imgur.com/hKo8ApU.png" group-title="Україна",Настоящее время
+https://rfe-ingest.akamaized.net/hls/live/2033043/tvmc05/master.m3u8
+#EXTINF:-1 tvg-id="DW.Russian.[EU].ua" tvg-chno="41" tvg-logo="https://i.imgur.com/8MRNFb9.png" group-title="Україна",DW (русский)
+https://dwamdstream110.akamaized.net/hls/live/2017971/dwstream110/master.m3u8
+#EXTINF:-1 tvg-id="Сварожичи.[UA-UA].ua" tvg-chno="42" group-title="Україна",Сварожичі
+https://svarozhichi.cdn-03.cosmonova.net.ua/mobile-app/main/svarozhichi/master.m3u8
+#EXTINF:-1 tvg-chno="43" radio="true" group-title="Радіо",Українське радіо
+https://radio.ukr.radio/ur1-mp3
+#EXTINF:-1 tvg-id="УР2.(Промінь).[UA-UA].ua" tvg-chno="44" radio="true" group-title="Радіо",Радіо Промінь
+https://radio.ukr.radio/ur2-mp3
+#EXTINF:-1 tvg-chno="45" radio="true" group-title="Радіо",Радіо Культура
+https://radio.ukr.radio/ur3-mp3
